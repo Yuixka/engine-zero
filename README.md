@@ -8,7 +8,9 @@ python -m pip install cadquery==2.8.0
 python cad/build_3d.py cad/sample_parts.json --output cad/generated
 ```
 
-This is an **initial component CAD exporter**, not a fully assembled, fabricated or physics-verified machine. Next delivery milestone: posed 3D assembly and explicit joint pins/ground fixtures.
+## Downloadable layered preview (December 9, 2026)
+
+After generating sample parts above, run `python cad/build_preview_sample.py cad/sample_parts.json cad/generated/layered_preview.step`. The STEP and adjacent JSON are also available in the [CAD CI artifact](https://github.com/Yuixka/engine-zero/actions/runs/45506470583). XY remains body-local; axial gaps are illustrative, not manufacturing tolerances. For the separate nominal pin-stack exporter see [cad/PIN_STACK.md](cad/PIN_STACK.md). Next: solved XY transforms and grounded supports; no physical validation.
 
 ---
 

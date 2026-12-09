@@ -51,3 +51,8 @@
 - Confirmed independent GitHub Actions CAD job success; demo package includes all three STEP/STL parts.
 - Refocused the three scheduled engineers from paper experiments to working CAD/assembly features.
 - Next: actual posed mechanism assembly, explicit joint pins and mounts, and engineering clearance verification; real-world functionality not yet proven.
+
+## 2026-12-09 — downloadable layered CAD preview
+- Integrated PR #30 after passing regression and CAD CI; STEP round-trip and JSON metadata are published in the CAD sample artifact.
+- PR #31 previously merged nominal shared-joint pin stacks; separate from the layered preview.
+- Solved XY, ground supports and physical fit remain unsupported.
