@@ -3,7 +3,7 @@
   "baseline_version": "0.4.0-alpha",
   "architecture": "five-workstream-coordinated-monorepo",
   "source_of_truth": "github:Yuixka/engine-zero",
-  "status": "experimental planar graph-based kinematics only",
+  "status": "planar graph kinematics with nominal 3D component and layered preview exports",
   "current_capabilities": [
     "joint/body graph",
     "four-bar and slider-crank primitives",
@@ -18,8 +18,9 @@
     "experimental nominal revolute pin/bore compatibility audit with explicit ground interfaces",
     "sampled nominal 2D projected interference risk diagnostic for nonadjacent moving components",
     "benchmark target-shape independence audit separating resampling controls from distinct objectives",
-    "experimental multi-resolution 2D projected clearance convergence diagnostic (research PR, not yet merged)",
-    "real OpenCascade parametric 3D STEP and STL solid exports for graph-derived R-joint links/hubs (input, coupler, rocker)"
+    "real OpenCascade parametric 3D STEP and STL solid exports for graph-derived R-joint links/hubs (input, coupler, rocker)",
+    "nominal shared moving-joint cylindrical pin-stack STEP export with explicit axial layers",
+    "downloadable layered STEP preview and JSON with STEP re-import validity and solid count checks"
   ],
   "not_yet_supported": [
     "true component connector compatibility",
@@ -31,6 +32,6 @@
     "assembled/mated 3D mechanism with real pin bodies, ground support and verified 3D collision clearances"
   ],
   "next_integrated_milestone": "deliver posed assembled 3D STEP solids with explicit pin/ground geometry, axial separation, and constrained joint mapping",
-  "last_test_outcome": "2026-11-23 PR #27 CadQuery real CAD build and roundtrip CI PASS (run 45268433522); merged into main in e3f127144e2bf2f40da4604c148e0a231cf28a71",
-  "notes": "Real STEP solids do not establish physically manufacturable assemblies; no force, stress, tolerance, 3D contact, ground/pin hardware, certification or invention novelty."
+  "last_test_outcome": "PR #30 regression and CAD CI passed (45506470789, 45506470583); merged 2026-12-09; post-merge CI not yet verified",
+  "notes": "Layered preview uses body-local XY; pin-stack exporter is separate. No ground supports, solved 3D assembly, retention, tolerance, load or physical validation."
 }
